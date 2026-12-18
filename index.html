@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="BookVoice FM 88.3 — independent literary media and broadcasting. Author interviews, live readings, podcasts, a book club and author services, streaming worldwide.">
+<link rel="icon" type="image/png" href="assets/images/bookvoice-fm-emblem.png">
+<title>BookVoice FM 88.3 — Where Authors, Stories &amp; Readers Connect</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="announce"><div class="wrap"><span id="announceText">Author submissions are open at BookVoice FM — tell us about your book.</span><a href="#/seasonal">Seasonal special →</a></div></div>
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+<header>
+  <div class="wrap">
+    <div class="navtop">
+      <a class="brand" href="#/" aria-label="BookVoice FM home">
+        <span class="brand-mark"><img src="assets/images/bookvoice-fm-emblem-small.png" alt="" width="440" height="284"></span>
+        <span><span class="brand-name">BookVoice <b>FM</b></span><span class="brand-sub">88.3 · Literary Broadcasting</span></span>
+      </a>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Switch to dark theme">☾</button>
+        <a class="btn btn-amber btn-sm" href="#/live">▶&nbsp; Listen Live</a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation"></nav>
+  </div>
+</header>
+<div class="identity" id="identityNotice">
+  <div class="wrap">
+    <p><strong>Check it is really us.</strong> Official email: <a href="mailto:support@bookvoicefm.com">support@bookvoicefm.com</a> · <a href="#/verify">Verify BookVoice FM</a></p>
+    <button id="identityClose" aria-label="Dismiss this notice">✕</button>
+  </div>
+</div>
+<main id="app" tabindex="-1"></main>
+<div id="modalRoot"></div>
+<div id="noticeRoot"></div>
+<footer id="siteFooter"></footer>
+<div class="bottom-player" aria-label="BookVoice FM player">
+  <div class="bp-seek"><input type="range" data-seek min="0" max="1000" value="0" aria-label="Seek in The Sweet Blue Distance by Rosina Lippi, interviewed by Joy Rachel"></div>
+  <div class="wrap">
+    <button class="bp-play" id="bpPlay" aria-label="Play The Sweet Blue Distance by Rosina Lippi, interviewed by Joy Rachel" aria-pressed="false">▶</button>
+    <div class="bp-meta"><span class="onair" id="bpKicker">88.3 FM · Joy Rachel</span><b id="bpTitle">The Sweet Blue Distance — Rosina Lippi</b><span id="bpMeta">Rosina Lippi, interviewed by Joy Rachel</span></div>
+    <span class="bp-time"><span data-time-cur>0:00</span> / <span data-time-dur>30:26</span></span>
+    <a class="btn btn-amber btn-sm" href="#/live">Listen Live</a>
+  </div>
+  <div class="bp-return" id="bpReturn" hidden><div class="bp-return-inner"><button type="button" class="track-return" data-main-play>Return to The Sweet Blue Distance interview</button></div></div>
+</div>
+<audio id="bvAudio" src="assets/audio/rosina-lippi-sweet-blue-distance.mp3" preload="metadata"></audio>
+<script src="js/main.js"></script>
+</body>
+</html>
